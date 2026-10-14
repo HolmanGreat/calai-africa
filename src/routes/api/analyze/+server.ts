@@ -1,6 +1,6 @@
 
 import { json } from '@sveltejs/kit';
-import { GEMINI_API_KEY } from '$env/static/private';
+import { GEMINI_API_KEY } from '$app/env/private';
 import { GoogleGenAI } from '@google/genai';
 import type { RequestHandler } from './$types';
 
