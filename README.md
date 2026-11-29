@@ -1,56 +1,68 @@
-# sv
+<div align="center">
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+# 🍲 CalAI Africa
+**Snap. Analyze. Track.**  
+*AI-powered calorie counting and macronutrient estimation built specifically for African cuisine.*
 
-## Creating a project
+[![License: MIT](https://shields.io)](https://opensource.org)
+[![PRs Welcome](https://shields.io)](http://makeapullrequest.com)
+[![Made for Africa](https://shields.io)](#)
 
-If you're seeing this, you've probably already done this step. Congrats!
+[Overview](#-overview) • [Features](#-features) • [Roadmap](#-roadmap)
 
-```sh
-# create a new project
-npx sv create my-app
-```
+</div>
 
-To recreate this project with the same configuration:
+---
 
-```sh
-# recreate this project
-npx sv@1.1.1 create --template minimal --types ts --add eslint prettier tailwindcss="plugins:typography,forms" --install npm calai-africa
-```
+## 📖 Overview
 
-## Adding features
+**CalAI** is part of the **Traven Project* aimed at also improving diabetes care in Africa, by understanding how diets also affect and contribute to blood glucose levels as well as its relationship to other factors such as drugs, exercise, genetics etc.
 
-Add features to your project with `sv add`:
+Most mainstream calorie-tracking apps rely on Western food databases, making it difficult to accurately log everyday African meals. **CalAI Africa** solves this by combining computer vision and localized nutritional datasets to identify indigenous dishes—from **Jollof Rice, Egusi, and Pounded Yam** to **Ugali, Injera, Waakye, Attiéké, Thieboudienne (Ceebu Jën) and Nyama Choma**—from a single photo.
 
-```sh
-npx sv add
-```
+---
 
-For example, to add Tailwind CSS:
+## ✨ Features
 
-```sh
-npx sv add tailwindcss
-```
+- **📸 Instant AI Meal Scanning:** Capture a photo or upload from your gallery to detect multiple food items on a single plate.
+- **⚖️ Smart Portion Estimation:** Automatically estimates serving sizes in grams/bowls with manual slider adjustments that recalculate macros in real time.
+- **🥗 Localized Nutrition Engine:** Calibrated for African cooking methods (stews, soups, swallows, fried plantains, and regional grains).
+- **📊 Daily Macro & Calorie Dashboard:** Visual progress rings and charts tracking daily calories, protein, carbs, fats, and streaks.
+- **✍️ Natural Language & Fix Results:** Describe a meal in plain text (e.g., *"2 wraps of fufu with egusi soup and 2 pieces of beef"*) or refine AI predictions with one tap.
+- **🔐 Secure User Profiles:** Personalized daily calorie and macro targets based on user biometrics and fitness goals.
 
-## Developing
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+## 🗺️ Roadmap
 
-```sh
-npm run dev
+- [x] Core meal photo upload and AI calorie estimation
+- [x] Daily calorie & macronutrient tracking dashboard
+- [ ] Offline food database caching for low-connectivity areas
+- [ ] Barcode scanner for packaged African foods & beverages
+- [ ] Multi-language support (Pidgin, Yoruba, Hausa, Igbo, Swahili, French)
 
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
+---
 
-## Building
+## 🤝 Contributing
 
-To create a production version of your app:
+Contributions are welcome! To add regional dishes or improve accuracy:
 
-```sh
-npm run build
-```
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/add-east-african-foods`)
+3. Commit your changes (`git commit -m "Add nutritional profiles for Kenyan & Ethiopian dishes"`)
+4. Push to the branch (`git push origin feature/add-east-african-foods`)
+5. Open a Pull Request
 
-You can preview the production build with `npm run preview`.
+---
 
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+## 📄 License
+
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+
+---
+
+## 👨‍💻 Author
+
+**HolmanGreat**
+**Gilcare**
+- GitHub: [@HolmanGreat](https://github.com/HolmanGreat)
+- GitHub: [@Gilcare](https://github.com/Gilcare)
