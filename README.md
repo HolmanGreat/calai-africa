@@ -66,3 +66,6 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 **Gilcare**
 - GitHub: [@HolmanGreat](https://github.com/HolmanGreat)
 - GitHub: [@Gilcare](https://github.com/Gilcare)
+
+
+Updated repository connection to Vercel.
