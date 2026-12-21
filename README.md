@@ -1,6 +1,7 @@
 <div align="center">
 
-# 🍲 CalAI Africa
+
+[![CalAI Africa Preview](Screenshot 2026-12-21 115718.png)](https://calai-africa-six.vercel.app)
 **Snap. Analyze. Track.**  
 *AI-powered calorie counting and macronutrient estimation built specifically for African cuisine.*
 
