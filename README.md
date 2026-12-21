@@ -1,13 +1,14 @@
-<div align="center">
+ <div align="center">
 
+[![CalAI Africa Preview](Screenshot%202026-12-21%20115718.png)](https://calai-africa-six.vercel.app)
 
-[![CalAI Africa Preview](Screenshot 2026-12-21 115718.png)](https://calai-africa-six.vercel.app)
-**Snap. Analyze. Track.**  
+**Snap. Analyze. Track.**
+
 *AI-powered calorie counting and macronutrient estimation built specifically for African cuisine.*
 
-[![License: MIT](https://shields.io)](https://opensource.org)
-[![PRs Welcome](https://shields.io)](http://makeapullrequest.com)
-[![Made for Africa](https://shields.io)](#)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
+[![Made for Africa](https://img.shields.io/badge/Made%20for-Africa-orange.svg)](#)
 
 [Overview](#-overview) • [Features](#-features) • [Roadmap](#-roadmap)
 
