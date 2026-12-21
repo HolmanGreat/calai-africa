@@ -1,6 +1,6 @@
  <div align="center">
 
-[![CalAI Africa Preview](Screenshot%202026-12-21%20115718.png)](https://calai-africa-six.vercel.app)
+[![CalAI Africa Preview](calai-preview.png)](https://calai-africa-six.vercel.app)
 
 **Snap. Analyze. Track.**
 
